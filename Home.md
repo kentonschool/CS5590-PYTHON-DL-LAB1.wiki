@@ -46,7 +46,7 @@ The problem was to show how to implement classes in the Python programming langu
 ![https://ibb.co/vLW3089](https://ibb.co/vLW3089)
 ![https://ibb.co/BjP7LmX](https://ibb.co/BjP7LmX)
 ## Problem 6 - Website table parsing
-The problem was to parse the US States wikipedia page and 
+The problem was to parse the US States wikipedia page and save the table data in a text file.
 ### Output:
 ![https://ibb.co/qDtbPSw](https://ibb.co/qDtbPSw)
 ![https://ibb.co/9Zg7GV3](https://ibb.co/9Zg7GV3)
