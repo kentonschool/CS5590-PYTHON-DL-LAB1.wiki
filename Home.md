@@ -7,7 +7,7 @@ The question was to implement a bank account system with depositing, withdrawing
 ### Output:
 
 ### Code:
-![](https://ibb.co/1GPRBVC)
+![](https://ibb.co/z71BBcB)
 ![](https://ibb.co/j4dsP1q)
 ## Problem 2 - Tuples
 The question asked to convert a list of tuples in the form:  
