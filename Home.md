@@ -1,31 +1,51 @@
-# I. Introduction
-This project is to show that the members of the group have learned the basics of programming in Python and is not intended to be an actual project with true goal or the intent of producing anything practical while still following a professional coding style.
-# II. Objectives
-As stated in the introduction, this project is a learning experiment to either refresh or to teach the basics of Python programming.  
-The entire goal is to implement solutions to 6 basic programming problems in the Python programming language. 
-# III. Approaches/Methods
-The project was split between the two group members as such:  
+# Objective:
+Implement solutions to the 6 problems found in the document presented to the Python/Deep Learning class at UMKC SP2019 semester.  
   
-Syed:
-* Question 1
-* Question 2  
-  
-Kenton:
-* Question 3
-* Question 4
-* Question 5
-* Question 6
-# IV. Workflow
-As the problems are basic, the workflow was not organized in any particular way.  
-The solutions were implemented however the group member saw fit. 
-# V. Datasets
-There were no datasets used in this project.
-# VI. Parameters
-The parameters of the project were simply to create programs that produced an output like what the assignment document showed.  
-The rest of the implementation was left to us.
-# VII. Evaluation & Discussion
-(Honestly I'm not sure what this section is supposed to include so I'm going to write about validation of the solutions)  
-The solutions to the problems were tested rigorously under many kinds of input to ensure that under any reasonable input, the program would function correctly.
-# VIII. Conclusion
-The problems given were useful as a refresher for those familiar to python but were tedious.  
-The problems were most likely helpful to any new learners of the language and could be used in a beginner classroom to good effect.
+# Problems:
+## Problem 1 - Bank Account
+The question was to implement a bank account system with depositing, withdrawing and seeing the total balance at the end.
+### Output:
+
+### Code:
+![](https://ibb.co/1GPRBVC)
+![](https://ibb.co/j4dsP1q)
+## Problem 2 - Tuples
+The question asked to convert a list of tuples in the form:  
+(name, (class, number))  
+To a dictionary in the form:  
+(name: (class1, number1), (class2, number2), ... (classN, numberN))  
+### Output:
+
+### Code:
+![](https://ibb.co/K7jWvWZ)
+## Problem 3 - Students in common and not in common
+The problem was to find the union between two lists of students and then the difference between two lists of students.
+### Output:
+
+### Code:
+![](https://ibb.co/VNrnzD4)
+## Problem 4 - Longest sub-string with non-repeating characters
+The problem was to find, in a string, the longest sub-string with no repeating characters.
+### Output:
+
+### Code:
+![](https://ibb.co/ByG5Lm9)
+## Problem 5 - Airline Booking System
+The problem was to show how to implement classes in the Python programming language with inheritance.
+### Output:
+
+### Code:
+![](https://ibb.co/FmVfCkx)
+![](https://ibb.co/brrKLCB)
+![](https://ibb.co/Yh5fRzZ)
+![](https://ibb.co/ph2Pjyq)
+![](https://ibb.co/zs4ybBS)
+![](https://ibb.co/vLW3089)
+![](https://ibb.co/BjP7LmX)
+## Problem 6 - Website table parsing
+The problem was to parse the US States wikipedia page and 
+### Output:
+
+### Code:
+![](https://ibb.co/JtRpqNv)
+![](https://ibb.co/mqMJWPz)
